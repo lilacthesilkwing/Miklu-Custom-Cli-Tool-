@@ -1390,7 +1390,19 @@ const args = yargs(hideBin(process.argv))
                             "\"poor tuskasa...\" KAITO shakes his head." + 
                             "\"Wh-WHat is ist?\" YOu lok betwen the two frantically?. \"What have i done ot deseve such pitiful looks?\"" + 
                             "\"SOrr abotu that?\" KAITO apologizes. \"But I really do hope u fornd ur true feelings soon... And, also,.. if this SEKAI ever feels somewhat nostalgic...\"" + 
-                            "\"..please, hold on to those feelings\"",
+                            "\"..please, hold on to those feelings.\"",
+                        choices: [
+                            {name: "-> next", value: "wonderlandsSekai_1d"}
+                        ]
+                    },
+                    wonderlandsSekai_1d: {
+                        prompt: "\"Nostalgic? Why would I find this place nostalgic?\" YOu ask confusedly." + 
+                            "The two exchage a look, that yoiu can't read." + 
+                            "\"COme againw ith everyon else this time.\" Miku says ectiedly chnaging the subject \"Im sur they have the seame feelingsa as you tooo!!!!\"" + 
+                            "\"who is this every1 else? whay iam i just gett moire questionn than anwrs??/?\" U exclaim" + 
+                            "\"Don't worrry! As long as you keep  looking for your ture feelings, we'll meet agian soon!\"" + //kaito
+                            "\"bye for now tuska! untull we meet again(star emoji)\" description of appearing triagels" + 
+                            "\ more triabngle decripotipn b4 dis[applering \"wjai what!\"",
                         choices: [
                             {name: "-> next", value: ""}
                         ]
