@@ -1402,12 +1402,45 @@ const args = yargs(hideBin(process.argv))
                             "\"who is this every1 else? whay iam i just gett moire questionn than anwrs??/?\" U exclaim" + 
                             "\"Don't worrry! As long as you keep  looking for your ture feelings, we'll meet agian soon!\"" + //kaito
                             "\"bye for now tuska! untull we meet again(star emoji)\" description of appearing triagels" + 
-                            "\ more triabngle decripotipn b4 dis[applering \"wjai what!\"",
+                            "\ more triabngle decripotipn b4 dis[applering \"wjai what! weel mesa tagin.. hwat deos that-\"",
                         choices: [
                             {name: "-> next", value: ""}
                         ]
                     },
-                    WXStsukasaRoom_2: {},
+                    WXStsukasaRoom_2: {
+                        prompt: "/huh/ you open yur eyes to se ur room /whay wasd ths tderr?/" + 
+                            "\"I thikni twas a blitu a hype hatusne miku and a weird-\"" + 
+                            "\"Tsukasa?\" SAKi opens ur door. \"Tuskasa! if u donlt elve now yol be late to ur intevire2w!!!\"" + 
+                            "\"I know that! An it snot an interview!\"" + 
+                            "\"It dose matter waht it scalled. just heurry up and go before your late!\"",
+                        choices: []
+                    },
+                    WXSphoenixWonder_1: {
+                        prompt: "As yiu grt to he pheonux wonderland amuesment park, yiu check you watch, sighning in relife as you realixa eur not late." + 
+                        "\"Phew, I really thoguth that I was going to be late there! fortuantely mi smpweef dy feet whaen enoght to get me her eon time!!!!\"" + 
+                        "\"tosay in  amtekiangm y 1st big step n the path tpo star dsom. I'll strat my carrere ybydrawing the most attention to my self during this aduiftion.\"" +
+                        "\"My stage is cllalleing me1!!\" Yu set off towasrd your adution." + // "colro for the text art goes here" +
+                        "                  :-.                            -++.                                  .::              \n" +
+                        "  .--.     :....+-=+=+-+++++=-=+::....           #=*= =+--+.  .-:                      #=*:             \n" +
+                        " .--.-: ...-=-: :##+--#+-:++-:-=.++++.........=+=+=+++:=**==++=*+%==+       ===+++=  -:+=+::=====       \n" +
+                        "  -:  =:  .:---...:*--%+::+*-:=%==%%==%=-==-+*+=%#=+%=::=-++#+=%=%==#-++*=*:*:-+#=:++=##=+-+==#*+       \n" +
+                        "  .-. =-.....     :+::%+..++:.=%=+@%==%=-*#-:%+=++===+=:.--=%==#.%==#*=##=**#::+%=:=#=====-**---+:..:.  \n" +
+                        "   .-.=:         .:*.:%-:.*#.:%=#=--=##-:+#::#=%#####*#+=%%+%%@*.%--##=-===-#..+%-.--=%#*#%-=%+:-= .:   \n" +
+                        "    .--    .....   -#+=#*#++#*.  .::  *+=#=#++%=.    =#-==+%-....%::#=*=:-=:*#*#-####:     ++--++:..:.  \n" +
+                        "    .=--===-   .:-:.........:=+=++-..            ...:#*=-.=%.    -*=-*+.......................... :---: \n" +
+                        "    --:==..-=...--:        :+**#**#:   ....::...:.  -#=%%.:*.:....               .-=--.        :..::-:: \n" +
+                        "    -::-.-:.=.      .......+***+##-+**-  :++=+#+==+#**#*-*=*++*. #-==:====-:--:.#=-#%-=+...::....:.     \n" +
+                        "    .=:.. -=:.:...         .##+*++*#=-+.:**#%#+*%==@=-@+-#=#==*+:%**-+***#*=#*+*#--#+=*=  ---:..::      \n" +
+                        "      :---::=.            ===+#*+::%=-#=+*+*#++##+=@==@+=#%#+=*%=%=+:+++#*+*#+-**=::+#:+:.:.....:.      \n" +
+                        "            --            -#+#%*==+%=-%==*%*+*#:*+-#=-#-=#.#:-+%*%+-:*+=#*=+#+=+=*-***:      . :.       \n" +
+                        "        .=+=-=.            .##++*%**###%#%+      =%#+*%#-  .%+===%:-:=######=*%%%-.........::...        \n" +
+                        "        -++++-                                                                                          \n" +
+                        "          ..                                                                                            \x1b[0m\n" +
+                                                                                                                      
+                                                                                                                      
+                        "",
+                        choices: []
+                    },
                     WXSplaceholder: {
                         prompt: "\x1b[38;2;224;196;255muh oh! if you're seeing this, then that means that this part of the story hasn't been finished yet! \n" + 
                             "Would you like to...\x1b[0m", 
