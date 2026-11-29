@@ -1360,16 +1360,30 @@ const args = yargs(hideBin(process.argv))
                             {name: "-> next", value: ""}
                         ]
                     },
-                    wonderlnadsSekai_2a: {
+                    wonderlandsSekai_1b: {
                         //tsukasa-kun talks to the vocaliods
                         prompt: "YOu jumps in surpise at the stange girl who just jumpd out at you! \"WHo are you!!!?\"" + 
                             "\"I'm miku!!!!!!!!\" you scan the girl as u calm down (include sdescritpipn)" + 
-                            "\"\" " + 
-                            "" + 
-                            "",
+                            "\"miku? like hatsune miku? well i guess you have the llok\" you glance at the pigtsails?" + 
+                            "\"dont' forget avbout  me tsukasa. welcome!\" you notice a familar comein from a flap in thr sode of the circus ten that you are in." + 
+                            "\"KITO!!!... Miku and KITOA AThe same time.. this cna only mean one thing...\" you think (add movement) \"THis must be one of the stangest dreams that I have ever had!\"" + 
+                            "Miku gglesd. \"THis si ur SEKAI, Tsukasa!\"" + 
+                            "\"What? SEKAI?\"" + 
+                            "\"SEKAI is world created rom ur feeleings\"" + //kaito
+                            "\"general confustion from tsukasa kun\"" + 
+                            "\"kaito sais someth here\"" + 
+                            "\"ah yess this makes perfect sence\" youd o thinks but fake ing it \"no ti does not!\"" + 
+                            "ingnroing the exclamed \"Noo!\" from Miku, you contuine, \"Besisdes my true feeling shoave alsow ay been to becom the owrls geeretedst star!!!!!\"" + 
+                            "\"Whaeel that's part of ti, but...\" Miku trails off." + 
+                            "\"..DO you even remember why you wanted to become a star in the first place, Tuskadsas?\"", //kaito says this part
                         choices: [
-                            {name: "j", value: ""}
+                            {name: "-> next", value: ""}
                         ]
+                    },
+                    wonderlandsSekai_1c: {
+                        //tsukas kun can't rrmemmber (might also be last sekai scene but i might split it)
+                        prompt: "",
+                        choices: []
                     },
                     WXSplaceholder: {
                         prompt: "\x1b[38;2;224;196;255muh oh! if you're seeing this, then that means that this part of the story hasn't been finished yet! \n" + 
