@@ -1353,20 +1353,20 @@ const args = yargs(hideBin(process.argv))
                         //tsukas sees circus (incomplete as of 11/22/2026)
                         prompt: "When the light dies down, you open your eyes and start quickly looking around. \"Eh? A stage..?\" \n" + 
                             "/What is this place?/ You look around noticing all of the odd stage props stacked around the stage and what seems to be a tent-like stuctiure surrounding it. \n" +
-                            "\"Okay..I was in my room, and when I played that song it sent me here... I must be dreaming!\"" + 
-                            "As you look closer at the stage and your surroundings, you wonder... /Why does the stage seem so nostalgic?/" + 
-                            "\"Hey, Tsukasa!\"", //miku
+                            "\"Okay..I was in my room, and when I played that song it sent me here... I must be dreaming!\" \n" + 
+                            "As you look closer at the stage and your surroundings, you wonder... /Why does the stage seem so nostalgic?/ \n" + 
+                            "\"Hey ☆, Tsukasa!\"", //miku ☆★ <-- will be used later in the story during her lines
                         choices: [
-                            {name: "-> next", value: ""}
+                            {name: "-> next", value: "wonderlandsSekai_1b"}
                         ]
                     },
                     wonderlandsSekai_1b: {
                         //tsukasa-kun talks to the vocaliods
-                        prompt: "YOu jumps in surpise at the stange girl who just jumpd out at you! \"WHo are you!!!?\"" + 
-                            "\"I'm miku!!!!!!!!\" you scan the girl as u calm down (include sdescritpipn)" + 
-                            "\"miku? like hatsune miku? well i guess you have the llok\" you glance at the pigtsails?" + 
-                            "\"dont' forget avbout  me tsukasa. welcome!\" you notice a familar comein from a flap in thr sode of the circus ten that you are in." + 
-                            "\"KITO!!!... Miku and KITOA AThe same time.. this cna only mean one thing...\" you think (add movement) \"THis must be one of the stangest dreams that I have ever had!\"" + 
+                        prompt: "You jump in surprise at the strange girl who just jumped out at you! \"Who are you!?\"" + 
+                            "\"I'm Miku!!\" Calming down, you scan the girl and notice her bright red dress and the multicolored puffs of fabric adorning it." + 
+                            "\"You say you're Miku? Like Hatsune Miku? ..well, I guess you have the look down...\" You look upwards?, only now noticing the bright blue pigtails on either side of her head." + 
+                            "\"Don't forget about me Tsukasa. Welcome!\" You notice a guy? with dark blue hair enter the tent from a from a flap in its side that you must have missed on your first survey." + 
+                            "\"KAITO!!!... Miku and KAITO at the same time.. this can only mean one thing...\" You think for a moment. \"THis must be one of the stangest dreams that I have ever had!\"" + 
                             "Miku gglesd. \"THis si ur SEKAI, Tsukasa!\"" + 
                             "\"What? SEKAI?\"" + 
                             "\"SEKAI is world created rom ur feeleings\"" + //kaito
@@ -1377,14 +1377,25 @@ const args = yargs(hideBin(process.argv))
                             "\"Whaeel that's part of ti, but...\" Miku trails off." + 
                             "\"..DO you even remember why you wanted to become a star in the first place, Tuskadsas?\"", //kaito says this part
                         choices: [
-                            {name: "-> next", value: ""}
+                            {name: "-> next", value: "wonderlandsSekai_1c"}
                         ]
                     },
                     wonderlandsSekai_1c: {
-                        //tsukas kun can't rrmemmber (might also be last sekai scene but i might split it)
-                        prompt: "",
-                        choices: []
+                        //tsukas kun can't rrmemmber (might also be last sekai scene but i might split it) (Edit: its getting split)
+                        prompt: "\"What made me wahat to.. weell...\" You put your hand on you chin, thinking. \"Well, when I become a star.. I'll put on the bigeest shows ever!\"" + 
+                            "\"Uh huuh! ANd then.?\"" + 
+                            "\"Then when people coem and see my show...\" You pause to build the anticipation as miku lets aout an \"uhhuh? what abotu them?\"" + 
+                            "\"All eyes will be on the broghtedst atar there: me!\" YOu excalm proudly. \"once thay seee me they w''l definitly crii trears of joy!\"" + 
+                            "\"Yeea-oh...\" Miku deflates instanly at your statenbtmet. \"I knew it.. you've completely forgotten...\"" + 
+                            "\"poor tuskasa...\" KAITO shakes his head." + 
+                            "\"Wh-WHat is ist?\" YOu lok betwen the two frantically?. \"What have i done ot deseve such pitiful looks?\"" + 
+                            "\"SOrr abotu that?\" KAITO apologizes. \"But I really do hope u fornd ur true feelings soon... And, also,.. if this SEKAI ever feels somewhat nostalgic...\"" + 
+                            "\"..please, hold on to those feelings\"",
+                        choices: [
+                            {name: "-> next", value: ""}
+                        ]
                     },
+                    WXStsukasaRoom_2: {},
                     WXSplaceholder: {
                         prompt: "\x1b[38;2;224;196;255muh oh! if you're seeing this, then that means that this part of the story hasn't been finished yet! \n" + 
                             "Would you like to...\x1b[0m", 
