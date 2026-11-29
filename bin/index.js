@@ -1351,10 +1351,10 @@ const args = yargs(hideBin(process.argv))
                     },
                     wonderlandsSekai_1a: {
                         //tsukas sees circus (incomplete as of 11/22/2026)
-                        prompt: "When the light dies down, you open your eyes and start quickly looking around. \"Eh? A stage..?\"" + 
-                            "/What is this place?/ You look around noticing all of the " +
-                            "\"Okay..I was in my room, and when I played that song it sent me her or something... I must be dreaming\"" + 
-                            "As you look closer at the stage, you wonder... /Why does the stage seem so nostalgic?/" + 
+                        prompt: "When the light dies down, you open your eyes and start quickly looking around. \"Eh? A stage..?\" \n" + 
+                            "/What is this place?/ You look around noticing all of the odd stage props stacked around the stage and what seems to be a tent-like stuctiure surrounding it. \n" +
+                            "\"Okay..I was in my room, and when I played that song it sent me here... I must be dreaming!\"" + 
+                            "As you look closer at the stage and your surroundings, you wonder... /Why does the stage seem so nostalgic?/" + 
                             "\"Hey, Tsukasa!\"", //miku
                         choices: [
                             {name: "-> next", value: ""}
