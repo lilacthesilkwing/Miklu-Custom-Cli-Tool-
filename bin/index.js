@@ -1349,16 +1349,27 @@ const args = yargs(hideBin(process.argv))
                             {name: "-> next", value: "WXSplaceholder"},
                         ]
                     },
-                    wonderlandsSekai_1: {
+                    wonderlandsSekai_1a: {
                         //tsukas sees circus (incomplete as of 11/22/2026)
-                        prompt: "When the light dies down, you open your eyes and start quickly looking around. \"Eh? A circus..?\"" + 
-                            "/wbhat shos ro something/ You look around noticing all of the " +
-                            "" + 
-                            "" + 
-                            "" + 
+                        prompt: "When the light dies down, you open your eyes and start quickly looking around. \"Eh? A stage..?\"" + 
+                            "/What is this place?/ You look around noticing all of the " +
+                            "\"Okay..I was in my room, and when I played that song it sent me her or something... I must be dreaming\"" + 
+                            "As you look closer at the stage, you wonder... /Why does the stage seem so nostalgic?/" + 
+                            "\"Hey, Tsukasa!\"", //miku
+                        choices: [
+                            {name: "-> next", value: ""}
+                        ]
+                    },
+                    wonderlnadsSekai_2a: {
+                        //tsukasa-kun talks to the vocaliods
+                        prompt: "YOu jumps in surpise at the stange girl who just jumpd out at you! \"WHo are you!!!?\"" + 
+                            "\"I'm miku!!!!!!!!\" you scan the girl as u calm down (include sdescritpipn)" + 
+                            "\"\" " + 
                             "" + 
                             "",
-                        choices: []
+                        choices: [
+                            {name: "j", value: ""}
+                        ]
                     },
                     WXSplaceholder: {
                         prompt: "\x1b[38;2;224;196;255muh oh! if you're seeing this, then that means that this part of the story hasn't been finished yet! \n" + 
