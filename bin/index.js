@@ -1362,20 +1362,21 @@ const args = yargs(hideBin(process.argv))
                     },
                     wonderlandsSekai_1b: {
                         //tsukasa-kun talks to the vocaliods
-                        prompt: "You jump in surprise at the strange girl who just jumped out at you! \"Who are you!?\"" + 
+                        prompt: "You jump in surprise at the strange girl who just jumped out at you! \"Who are you!?\" \n" + 
                             "\"I'm Miku!!\" Calming down, you scan the girl and notice her bright red dress and the multicolored puffs of fabric adorning it." + 
                             "\"You say you're Miku? Like Hatsune Miku? ..well, I guess you have the look down...\" You look upwards?, only now noticing the bright blue pigtails on either side of her head." + 
-                            "\"Don't forget about me Tsukasa. Welcome!\" You notice a guy? with dark blue hair enter the tent from a from a flap in its side that you must have missed on your first survey." + 
+                            "\"Don't forget about me Tsukasa. Welcome!\" You notice a guy with dark blue hair enter the tent from a from a flap in its side that you must have missed on your first survey." + 
                             "\"KAITO!!!... Miku and KAITO at the same time.. this can only mean one thing...\" You think for a moment. \"THis must be one of the stangest dreams that I have ever had!\"" + 
-                            "Miku gglesd. \"THis si ur SEKAI, Tsukasa!\"" + 
+                            "Miku giggles. \"No, this is your SEKAI, Tsukasa!\"" + 
                             "\"What? SEKAI?\"" + 
-                            "\"SEKAI is world created rom ur feeleings\"" + //kaito
-                            "\"general confustion from tsukasa kun\"" + 
-                            "\"kaito sais someth here\"" + 
-                            "\"ah yess this makes perfect sence\" youd o thinks but fake ing it \"no ti does not!\"" + 
-                            "ingnroing the exclamed \"Noo!\" from Miku, you contuine, \"Besisdes my true feeling shoave alsow ay been to becom the owrls geeretedst star!!!!!\"" + 
-                            "\"Whaeel that's part of ti, but...\" Miku trails off." + 
-                            "\"..DO you even remember why you wanted to become a star in the first place, Tuskadsas?\"", //kaito says this part
+                            "\"The SEKAI is a world created from your feelings.\" KAITO elaborates." + //kaito
+                            "\"World created from feelings? What's that supposed to even mean? How absurd!\" You exclaim." + 
+                            "\"..Even if that was true, why are the two of you here?\"" + 
+                            "\"Miku and I are here because we want to help you find your true feelings.\" KAITO smiled. \"When you find your true feelings, songs will be born from them.\"" + 
+                            "\"Yes, yes... It makes /perfect/ sense that feelings will naturally transform into songs when..\" You think out loud \"That doesn't make /any/ sense!\"" + 
+                            "Ignoring the exclamed \"Noo!\" from Miku, you continue, \"Besides my true feelings have always been to become the world's greatest star!\"" + 
+                            "\"Well,.. that's definitely a part of it, but...\" Miku trails off." + 
+                            "\"..Do you even remember why you wanted to become a star in the first place, Tsukasa?\"", //kaito says this part
                         choices: [
                             {name: "-> next", value: "wonderlandsSekai_1c"}
                         ]
