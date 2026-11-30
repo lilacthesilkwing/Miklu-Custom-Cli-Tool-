@@ -1418,28 +1418,26 @@ const args = yargs(hideBin(process.argv))
                     },
                     WXSphoenixWonder_1: {
                         prompt: "As you get to the Pheonix Wonderland amusement park, you check your watch, sighing in relief as you realize that you're not late." + 
-                        "\"Phew, I really thought that I was going to be late there! Fortuantely my speedy feet were enough to get me here on time!\"" + 
-                        "\"Today is the day that I am taking my first big step on the path to stardom. I'll start my career by drawing the most attention to myself during this audition.\"" +
-                        "\"My stage is calling me!\" You set off toward your audition." + // "colro for the text art goes here" +
-                        "                  :-.                            -++.                                  .::              \n" +
-                        "  .--.     :....+-=+=+-+++++=-=+::....           #=*= =+--+.  .-:                      #=*:             \n" +
-                        " .--.-: ...-=-: :##+--#+-:++-:-=.++++.........=+=+=+++:=**==++=*+%==+       ===+++=  -:+=+::=====       \n" +
-                        "  -:  =:  .:---...:*--%+::+*-:=%==%%==%=-==-+*+=%#=+%=::=-++#+=%=%==#-++*=*:*:-+#=:++=##=+-+==#*+       \n" +
-                        "  .-. =-.....     :+::%+..++:.=%=+@%==%=-*#-:%+=++===+=:.--=%==#.%==#*=##=**#::+%=:=#=====-**---+:..:.  \n" +
-                        "   .-.=:         .:*.:%-:.*#.:%=#=--=##-:+#::#=%#####*#+=%%+%%@*.%--##=-===-#..+%-.--=%#*#%-=%+:-= .:   \n" +
-                        "    .--    .....   -#+=#*#++#*.  .::  *+=#=#++%=.    =#-==+%-....%::#=*=:-=:*#*#-####:     ++--++:..:.  \n" +
-                        "    .=--===-   .:-:.........:=+=++-..            ...:#*=-.=%.    -*=-*+.......................... :---: \n" +
-                        "    --:==..-=...--:        :+**#**#:   ....::...:.  -#=%%.:*.:....               .-=--.        :..::-:: \n" +
-                        "    -::-.-:.=.      .......+***+##-+**-  :++=+#+==+#**#*-*=*++*. #-==:====-:--:.#=-#%-=+...::....:.     \n" +
-                        "    .=:.. -=:.:...         .##+*++*#=-+.:**#%#+*%==@=-@+-#=#==*+:%**-+***#*=#*+*#--#+=*=  ---:..::      \n" +
-                        "      :---::=.            ===+#*+::%=-#=+*+*#++##+=@==@+=#%#+=*%=%=+:+++#*+*#+-**=::+#:+:.:.....:.      \n" +
-                        "            --            -#+#%*==+%=-%==*%*+*#:*+-#=-#-=#.#:-+%*%+-:*+=#*=+#+=+=*-***:      . :.       \n" +
-                        "        .=+=-=.            .##++*%**###%#%+      =%#+*%#-  .%+===%:-:=######=*%%%-.........::...        \n" +
-                        "        -++++-                                                                                          \n" +
-                        "          ..                                                                                            \x1b[0m\n" +
-                                                                                                                      
-                                                                                                                      
-                        "",
+                            "\"Phew, I really thought that I was going to be late there! Fortuantely my speedy feet were enough to get me here on time!\"" + 
+                            "\"Today is the day that I am taking my first big step on the path to stardom. I'll start my career by drawing the most attention to myself during this audition.\"" +
+                            "\"My stage is calling me!\" You set off toward your audition." + // "colro for the text art goes here" +
+                            "                  :-.                            -++.                                  .::              \n" +
+                            "  .--.     :....+-=+=+-+++++=-=+::....           #=*= =+--+.  .-:                      #=*:             \n" +
+                            " .--.-: ...-=-: :##+--#+-:++-:-=.++++.........=+=+=+++:=**==++=*+%==+       ===+++=  -:+=+::=====       \n" +
+                            "  -:  =:  .:---...:*--%+::+*-:=%==%%==%=-==-+*+=%#=+%=::=-++#+=%=%==#-++*=*:*:-+#=:++=##=+-+==#*+       \n" +
+                            "  .-. =-.....     :+::%+..++:.=%=+@%==%=-*#-:%+=++===+=:.--=%==#.%==#*=##=**#::+%=:=#=====-**---+:..:.  \n" +
+                            "   .-.=:         .:*.:%-:.*#.:%=#=--=##-:+#::#=%#####*#+=%%+%%@*.%--##=-===-#..+%-.--=%#*#%-=%+:-= .:   \n" +
+                            "    .--    .....   -#+=#*#++#*.  .::  *+=#=#++%=.    =#-==+%-....%::#=*=:-=:*#*#-####:     ++--++:..:.  \n" +
+                            "    .=--===-   .:-:.........:=+=++-..            ...:#*=-.=%.    -*=-*+.......................... :---: \n" +
+                            "    --:==..-=...--:        :+**#**#:   ....::...:.  -#=%%.:*.:....               .-=--.        :..::-:: \n" +
+                            "    -::-.-:.=.      .......+***+##-+**-  :++=+#+==+#**#*-*=*++*. #-==:====-:--:.#=-#%-=+...::....:.     \n" +
+                            "    .=:.. -=:.:...         .##+*++*#=-+.:**#%#+*%==@=-@+-#=#==*+:%**-+***#*=#*+*#--#+=*=  ---:..::      \n" +
+                            "      :---::=.            ===+#*+::%=-#=+*+*#++##+=@==@+=#%#+=*%=%=+:+++#*+*#+-**=::+#:+:.:.....:.      \n" +
+                            "            --            -#+#%*==+%=-%==*%*+*#:*+-#=-#-=#.#:-+%*%+-:*+=#*=+#+=+=*-***:      . :.       \n" +
+                            "        .=+=-=.            .##++*%**###%#%+      =%#+*%#-  .%+===%:-:=######=*%%%-.........::...        \n" +
+                            "        -++++-                                                                                          \n" +
+                            "          ..                                                                                            \x1b[0m\n" +
+                            "insert ending message here",
                         choices: []
                     },
                     WXSplaceholder: {
@@ -1454,17 +1452,27 @@ const args = yargs(hideBin(process.argv))
                     //{name: "sec1", value: "opening", prompt: "Tsukasa seeks employment"}
                 },
                 niigo: {
-                    kande: {
-                        prompt: "kanade sees a her screen flashing!!! what uis happlened?",
+                    N25kanadeRoom_1a: {
+                        //kanade edits music w/ the rest of nightcord
+                        prompt: "You adjust one of the settings on your music synthesiszer. \"\"" + 
+                            "*Ding* \"Hmm a noitfication?\" YOu open inght corad the thisg the " + 
+                            "/messgaes from yuki/" + 
+                            "/I have to kepe creating music/" + 
+                            "/memory of music box/" + 
+                            "\"need to keep workign\"" + 
+                            "*Flash* /Hmm?/",
                         choices: [
-                            {name: "click the screen", value: "mafu"},
-                            {name: "don't click the screen", value: "enams"},
+                            {name: "check your files", value: "N25kanadeRoom_1b"},
+                            {name: "continue composing", value: "N25deadend_1"},
                             {name: "try a different path?", value: "chooseGroup"},
                             {name: "Exit game", value: "itisfinished"}
                         ]
                     },
-                    mafu: {
-                        prompt: "kandade gets transprted to new place- oh my gosh is that Hatsune Miku from the hit game Project Sekai Colorful Stage featuring Hatsune Miku!!!!!??!?!????!??!?!??!?!?!?!?!?!?!?? omg wow so cool!!!!!",
+                    N25deadend_1: {
+                        prompt: "kaade keep workoing and working and wokring" + 
+                            ".....thump" + 
+                            "",
+                        //"kandade gets transprted to new place- oh my gosh is that Hatsune Miku from the hit game Project Sekai Colorful Stage featuring Hatsune Miku!!!!!??!?!????!??!?!??!?!?!?!?!?!?!?? omg wow so cool!!!!!",
                         choices: [
                             {name: "so", value: "kande"},
                             {name: "emoved", value: "enams"}
