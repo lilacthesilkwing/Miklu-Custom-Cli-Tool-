@@ -1383,29 +1383,29 @@ const args = yargs(hideBin(process.argv))
                     },
                     wonderlandsSekai_1c: {
                         //tsukas kun can't rrmemmber (might also be last sekai scene but i might split it) (Edit: its getting split)
-                        prompt: "\"What made me wahat to.. weell...\" You put your hand on you chin, thinking. \"Well, when I become a star.. I'll put on the bigeest shows ever!\"" + 
-                            "\"Uh huuh! ANd then.?\"" + 
-                            "\"Then when people coem and see my show...\" You pause to build the anticipation as miku lets aout an \"uhhuh? what abotu them?\"" + 
-                            "\"All eyes will be on the broghtedst atar there: me!\" YOu excalm proudly. \"once thay seee me they w''l definitly crii trears of joy!\"" + 
-                            "\"Yeea-oh...\" Miku deflates instanly at your statenbtmet. \"I knew it.. you've completely forgotten...\"" + 
-                            "\"poor tuskasa...\" KAITO shakes his head." + 
-                            "\"Wh-WHat is ist?\" YOu lok betwen the two frantically?. \"What have i done ot deseve such pitiful looks?\"" + 
-                            "\"SOrr abotu that?\" KAITO apologizes. \"But I really do hope u fornd ur true feelings soon... And, also,.. if this SEKAI ever feels somewhat nostalgic...\"" + 
+                        prompt: "\"What made me want to.. Well...\" You put your hand on your chin, thinking. \"Well, when I become a star.. I'll put on the bigeest shows ever!\"" + 
+                            "\"Uh huuh! ANd then.?\" Miku queiried, eyes sparkling." + 
+                            "\"Then when people come and see my show...\" You pause to build the anticipation, as miku askes \"Uhhuh? what about them?\"" + 
+                            "\"All eyes will be on the brightest star there: me!\" You exclaim proudly. \"Once they see me they will definitely cry tears of joy!\"" + 
+                            "\"Yeea-oh...\" Miku deflates instanly at your statement. \"I knew it.. you've completely forgotten...\"" + 
+                            "\"Poor tuskasa...\" KAITO shakes his head." + 
+                            "\"Wh-What is it?\" YOu look between the two frantically. \"What have I done to deserve such pitiful looks?\"" + 
+                            "\"Sorry about that,\" KAITO apologizes. \"But I really do hope you find your true feelings soon... And, also,.. if this SEKAI ever feels somewhat nostalgic...\"" + 
                             "\"..please, hold on to those feelings.\"",
                         choices: [
                             {name: "-> next", value: "wonderlandsSekai_1d"}
                         ]
                     },
                     wonderlandsSekai_1d: {
-                        prompt: "\"Nostalgic? Why would I find this place nostalgic?\" YOu ask confusedly." + 
-                            "The two exchage a look, that yoiu can't read." + 
-                            "\"COme againw ith everyon else this time.\" Miku says ectiedly chnaging the subject \"Im sur they have the seame feelingsa as you tooo!!!!\"" + 
-                            "\"who is this every1 else? whay iam i just gett moire questionn than anwrs??/?\" U exclaim" + 
-                            "\"Don't worrry! As long as you keep  looking for your ture feelings, we'll meet agian soon!\"" + //kaito
-                            "\"bye for now tuska! untull we meet again(star emoji)\" description of appearing triagels" + 
-                            "\ more triabngle decripotipn b4 dis[applering \"wjai what! weel mesa tagin.. hwat deos that-\"",
+                        prompt: "\"Nostalgic? Why would I find this place nostalgic?\" You ask confusedly." + 
+                            "The two exchange a look, that you can't read." + 
+                            "\"Make sure to come again but with everyone else next time!\" Miku says exctiedly, changing the subject. \"I'm sure they have the same feelings as you do!\"" + 
+                            "\"Who is this everyone else that you're talking about? why am I just getting more questions than answers?\" You exclaim." + 
+                            "\"Don't worry! As long as you keep looking for your ture feelings, we'll meet again soon!\"" + //kaito
+                            "You notice sparkly, near-transparent red, blue and yellow triangles appearing around you as your surroundings get lighter. \"Bye for now, Tsukasa! Until we meet again☆\"" + 
+                            "As your surroundings get brighter, you try to ask one more question. \"Wait, we'll meet again.. what does that-\"",
                         choices: [
-                            {name: "-> next", value: ""}
+                            {name: "-> next", value: "WXStsukasaRoom_2"}
                         ]
                     },
                     WXStsukasaRoom_2: {
