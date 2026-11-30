@@ -1351,32 +1351,32 @@ const args = yargs(hideBin(process.argv))
                     },
                     wonderlandsSekai_1a: {
                         //tsukas sees circus (incomplete as of 11/22/2026)
-                        prompt: "When the light dies down, you open your eyes and start quickly looking around. \"Eh? A stage..?\" \n" + 
-                            "/What is this place?/ You look around noticing all of the odd stage props stacked around the stage and what seems to be a tent-like stuctiure surrounding it. \n" +
-                            "\"Okay..I was in my room, and when I played that song it sent me here... I must be dreaming!\" \n" + 
-                            "As you look closer at the stage and your surroundings, you wonder... /Why does the stage seem so nostalgic?/ \n" + 
-                            "\"Hey ☆, Tsukasa!\"", //miku ☆★ <-- will be used later in the story during her lines
+                        prompt: "When the light dies down, you open your eyes and start quickly looking around. \"\x1b[38;2;255;187;0mEh? A stage..?\x1b[0m\" \n" + 
+                            "\x1b[3m\x1b[38;2;255;187;0mWhat is this place?\x1b[0m You look around noticing all of the odd stage props stacked around the stage and what seems to be a tent-like stuctiure surrounding it. \n" +
+                            "\"\x1b[38;2;255;187;0mOkay..I was in my room, and when I played that song it sent me here... I must be dreaming!\x1b[0m\" \n" + 
+                            "As you look closer at the stage and your surroundings, you wonder... \x1b[3m\x1b[38;2;255;187;0mWhy does the stage seem so nostalgic?\x1b[0m \n" + 
+                            "\"\x1b[38;2;51;204;186mHey ☆, Tsukasa!\x1b[0m\"", //miku ☆★ <-- will be used later in the story during her lines
                         choices: [
                             {name: "-> next", value: "wonderlandsSekai_1b"}
                         ]
                     },
                     wonderlandsSekai_1b: {
                         //tsukasa-kun talks to the vocaliods
-                        prompt: "You jump in surprise at the strange girl who just jumped out at you! \"Who are you!?\" \n" + 
-                            "\"I'm Miku!!\" Calming down, you scan the girl and notice her bright red dress and the multicolored puffs of fabric adorning it." + 
-                            "\"You say you're Miku? Like Hatsune Miku? ..well, I guess you have the look down...\" You look upwards?, only now noticing the bright blue pigtails on either side of her head." + 
-                            "\"Don't forget about me Tsukasa. Welcome!\" You notice a guy with dark blue hair enter the tent from a from a flap in its side that you must have missed on your first survey." + 
-                            "\"KAITO!!!... Miku and KAITO at the same time.. this can only mean one thing...\" You think for a moment. \"THis must be one of the stangest dreams that I have ever had!\"" + 
-                            "Miku giggles. \"No, this is your SEKAI, Tsukasa!\"" + 
-                            "\"What? SEKAI?\"" + 
-                            "\"The SEKAI is a world created from your feelings.\" KAITO elaborates." + //kaito
-                            "\"World created from feelings? What's that supposed to even mean? How absurd!\" You exclaim." + 
-                            "\"..Even if that was true, why are the two of you here?\"" + 
-                            "\"Miku and I are here because we want to help you find your true feelings.\" KAITO smiled. \"When you find your true feelings, songs will be born from them.\"" + 
-                            "\"Yes, yes... It makes /perfect/ sense that feelings will naturally transform into songs when..\" You think out loud \"That doesn't make /any/ sense!\"" + 
-                            "Ignoring the exclamed \"Noo!\" from Miku, you continue, \"Besides my true feelings have always been to become the world's greatest star!\"" + 
-                            "\"Well,.. that's definitely a part of it, but...\" Miku trails off." + 
-                            "\"..Do you even remember why you wanted to become a star in the first place, Tsukasa?\"", //kaito says this part
+                        prompt: "You jump in surprise at the strange girl who just jumped out at you! \"\x1b[38;2;255;187;0mWho are you!?\x1b[0m\" \n" + 
+                            "\"\x1b[38;2;51;204;186mI'm Miku!!\x1b[0m\" Calming down, you scan the girl and notice her bright red dress and the multicolored puffs of fabric adorning it. \n" + 
+                            "\"\x1b[38;2;255;187;0mMiku? Like Hatsune Miku? ..well, I guess you have the look down...\x1b[0m\" You look upwards, only now noticing the bright blue pigtails on either side of her head. \n" + 
+                            "\"\x1b[38;2;51;103;203mDon't forget about me Tsukasa. Welcome!\x1b[0m\" You notice a guy with dark blue hair enter the tent from a from a flap in its side that you must have missed on your first survey. \n" + 
+                            "\"\x1b[38;2;255;187;0mKAITO!!!... Miku and KAITO at the same time.. this can only mean one thing...\x1b[0m\" You think for a moment. \"\x1b[38;2;255;187;0mThis must be one of the stangest dreams that I have ever had!\x1b[0m\" \n" + 
+                            "Miku giggles. \"\x1b[38;2;51;204;186mNo, this is your SEKAI, Tsukasa!\x1b[0m\" \n" + 
+                            "\"\x1b[38;2;255;187;0mWhat? SEKAI?\x1b[0m\" \n" + 
+                            "\"\x1b[38;2;51;103;203mThe SEKAI is a world created from your feelings.\x1b[0m\" KAITO elaborates. \n" + //kaito
+                            "\"\x1b[38;2;255;187;0mWorld created from feelings? What's that supposed to even mean? How absurd!\x1b[0m\" You exclaim. \n" + 
+                            "\"\x1b[38;2;255;187;0m..Even if that was true, why are the two of you here?\x1b[0m\"" + 
+                            "\"\x1b[38;2;51;103;203mMiku and I are here because we want to help you find your true feelings.\x1b[0m\" KAITO smiled. \"\x1b[38;2;51;103;203mWhen you find your true feelings, songs will be born from them.\x1b[0m\"" + 
+                            "\"\x1b[38;2;255;187;0mYes, yes... It makes \x1b[3mperfect\x1b[23m sense that feelings will naturally transform into songs when..\x1b[0m\" You think out loud \"\x1b[38;2;255;187;0mThat doesn't make \x1b[3many\x1b[23m sense!\x1b[0m\"" + 
+                            "Ignoring the exclaimed \"\x1b[38;2;51;204;186mNoo!\x1b[0m\" from Miku, you continue, \"\x1b[38;2;255;187;0mBesides, my true feelings have always been to become the world's greatest star!\x1b[0m\"" + 
+                            "\"\x1b[38;2;51;204;186mWell,.. that's definitely a part of it, but...\x1b[0m\" Miku trails off." + 
+                            "\"\x1b[38;2;51;103;203m..Do you even remember why you wanted to become a star in the first place, Tsukasa?\x1b[0m\"", //kaito says this part
                         choices: [
                             {name: "-> next", value: "wonderlandsSekai_1c"}
                         ]
