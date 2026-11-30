@@ -1417,10 +1417,10 @@ const args = yargs(hideBin(process.argv))
                         choices: []
                     },
                     WXSphoenixWonder_1: {
-                        prompt: "As yiu grt to he pheonux wonderland amuesment park, yiu check you watch, sighning in relife as you realixa eur not late." + 
-                        "\"Phew, I really thoguth that I was going to be late there! fortuantely mi smpweef dy feet whaen enoght to get me her eon time!!!!\"" + 
-                        "\"tosay in  amtekiangm y 1st big step n the path tpo star dsom. I'll strat my carrere ybydrawing the most attention to my self during this aduiftion.\"" +
-                        "\"My stage is cllalleing me1!!\" Yu set off towasrd your adution." + // "colro for the text art goes here" +
+                        prompt: "As you get to the Pheonix Wonderland amusement park, you check your watch, sighing in relief as you realize that you're not late." + 
+                        "\"Phew, I really thought that I was going to be late there! Fortuantely my speedy feet were enough to get me here on time!\"" + 
+                        "\"Today is the day that I am taking my first big step on the path to stardom. I'll start my career by drawing the most attention to myself during this audition.\"" +
+                        "\"My stage is calling me!\" You set off toward your audition." + // "colro for the text art goes here" +
                         "                  :-.                            -++.                                  .::              \n" +
                         "  .--.     :....+-=+=+-+++++=-=+::....           #=*= =+--+.  .-:                      #=*:             \n" +
                         " .--.-: ...-=-: :##+--#+-:++-:-=.++++.........=+=+=+++:=**==++=*+%==+       ===+++=  -:+=+::=====       \n" +
