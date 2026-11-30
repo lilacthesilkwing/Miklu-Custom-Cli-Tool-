@@ -1409,11 +1409,11 @@ const args = yargs(hideBin(process.argv))
                         ]
                     },
                     WXStsukasaRoom_2: {
-                        prompt: "/huh/ you open yur eyes to se ur room /whay wasd ths tderr?/" + 
-                            "\"I thikni twas a blitu a hype hatusne miku and a weird-\"" + 
-                            "\"Tsukasa?\" SAKi opens ur door. \"Tuskasa! if u donlt elve now yol be late to ur intevire2w!!!\"" + 
-                            "\"I know that! An it snot an interview!\"" + 
-                            "\"It dose matter waht it scalled. just heurry up and go before your late!\"",
+                        prompt: "/Huh?/ you open your eyes to see your room. \"I fell asleep?\"" + 
+                            "\"That was a strange dream... Something about a super hyper Hatusne Miku and also-\"" + 
+                            "\"Tsukasa?\" Saki opens your door, cutting off your thoughts. \"Tsukasa! if you don't leave right now you'll be late to your interview!\"" + 
+                            "\"I know that! And it's not an interview! It's an audition!\"" + 
+                            "\"It doesn't matter what its called. Just hurry up and go before you're late!\"",
                         choices: []
                     },
                     WXSphoenixWonder_1: {
