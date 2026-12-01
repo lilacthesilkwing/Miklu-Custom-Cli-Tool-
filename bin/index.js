@@ -1402,27 +1402,27 @@ const args = yargs(hideBin(process.argv))
                             "\"\x1b[38;2;51;204;186mMake sure to come again but with everyone else next time!\x1b[0m\" Miku says excitedly, changing the subject. \"\x1b[38;2;51;204;186mI'm sure they have the same feelings as you do!\x1b[0m\" \n" + 
                             "\"\x1b[38;2;255;187;0mWho is this everyone else that you're talking about? Why am I just getting more questions than answers?\x1b[0m\" You exclaim. \n" + 
                             "\"\x1b[38;2;51;103;203mDon't worry! As long as you keep looking for your true feelings, we'll meet again soon!\x1b[0m\" \n" + //kaito
-                            "You notice sparkly, near-transparent red, blue and yellow triangles appearing around you as your surroundings get lighter. \"\x1b[38;2;51;204;186mBye for now, Tsukasa! Until we meet again☆\x1b[0m\"" + 
+                            "You notice sparkly, near-transparent red, blue and yellow triangles appearing around you as your surroundings get lighter. \"\x1b[38;2;51;204;186mBye for now, Tsukasa! Until we meet again☆\x1b[0m\" \n" + 
                             "As your surroundings get brighter, you try to ask one more question. \"\x1b[38;2;255;187;0mWait, we'll meet again.. what does that-\x1b[0m\"",
                         choices: [
                             {name: "-> next", value: "WXStsukasaRoom_2"}
                         ]
                     },
                     WXStsukasaRoom_2: {
-                        prompt: "/Huh?\x1b[0m] you open your eyes to see your room. \"I fell asleep?\x1b[0m\"" + 
-                            "\"That was a strange dream... Something about a super hyper Hatusne Miku and also-\x1b[0m\"" + 
-                            "\"Tsukasa?\x1b[0m\" Saki opens your door, cutting off your thoughts. \"\x1b[38;2Tsukasa! if you don't leave right now you'll be late to your interview!\x1b[0m\"" + 
-                            "\"I know that! And it's not an interview! It's an audition!\x1b[0m\"" + 
+                        prompt: "\x1b[3m\x1b[38;2;255;187;0mHuh?\x1b[0m you open your eyes to see your room. \"I fell asleep?\x1b[0m\" \n" + 
+                            "\"\x1b[38;2;255;187;0mThat was a strange dream... Something about a super hyper Hatusne Miku and also-\x1b[0m\" \n" + 
+                            "\"\x1b[38;2;255;221;69mTsukasa?\x1b[0m\" Saki opens your door, cutting off your thoughts. \"\x1b[38;2;255;221;69mTsukasa! if you don't leave right now you'll be late to your interview!\x1b[0m\" \n" + 
+                            "\"\x1b[38;2;255;187;0mI know that! And it's not an interview! It's an audition!\x1b[0m\" \n" + 
                             "\"\x1b[38;2;255;221;69mIt doesn't matter what its called. Just hurry up and go before you're late!\x1b[0m\"",
                         choices: [
                             {name: "-> next", value: "WXSphoenixWonder_1"}
                         ]
                     },
                     WXSphoenixWonder_1: {
-                        prompt: "As you get to the Pheonix Wonderland amusement park, you check your watch, sighing in relief as you realize that you're not late." + 
-                            "\"Phew, I really thought that I was going to be late there! Fortuantely my speedy feet were enough to get me here on time!\"" + 
-                            "\"Today is the day that I am taking my first big step on the path to stardom. I'll start my career by drawing the most attention to myself during this audition.\"" +
-                            "\"My stage is calling me!\" You set off toward your audition." + // "colro for the text art goes here" +
+                        prompt: "As you get to the Phoenix Wonderland amusement park, you check your watch, sighing in relief as you realize that you're not late. \n" + 
+                            "\"\x1b[38;2;255;187;0mPhew, I really thought that I was going to be late there! Fortuantely my speedy feet were enough to get me here on time!\x1b[0m\" \n" + 
+                            "\"\x1b[38;2;255;187;0mToday is the day that I am taking my first big step on the path to stardom. I'll start my career by drawing the most attention to myself during this audition.\x1b[0m\" \n" +
+                            "\"\x1b[38;2;255;187;0mMy stage is calling me!\x1b[0m\" You set off toward your audition. \n" + "\n\n\n\n\n\n\x1b[38;2;255;153;0m" +
                             "                  :-.                            -++.                                  .::              \n" +
                             "  .--.     :....+-=+=+-+++++=-=+::....           #=*= =+--+.  .-:                      #=*:             \n" +
                             " .--.-: ...-=-: :##+--#+-:++-:-=.++++.........=+=+=+++:=**==++=*+%==+       ===+++=  -:+=+::=====       \n" +
@@ -1439,15 +1439,20 @@ const args = yargs(hideBin(process.argv))
                             "        .=+=-=.            .##++*%**###%#%+      =%#+*%#-  .%+===%:-:=######=*%%%-.........::...        \n" +
                             "        -++++-                                                                                          \n" +
                             "          ..                                                                                            \x1b[0m\n" +
-                            "insert ending message here",
-                        choices: []
+                            "\x1b[3m\x1b[38;2;224;196;255mCongratulations, you have finished the opening section of Wonderlands x Showtime's story and unlocked a checkpoint! \n" + 
+                            "Would you like to...\x1b[0m",
+                        choices: [
+                            {name: "-> next", value: "WXSplaceholder"},
+                            {name: "choose a new path", value: "chooseGroup"},
+                            {name: "Exit game", value: "itisfinished"}
+                        ]
                     },
                     WXSplaceholder: {
-                        prompt: "\x1b[38;2;224;196;255muh oh! if you're seeing this, then that means that this part of the story hasn't been finished yet! \n" + 
+                        prompt: "\x1b[3m\x1b[38;2;224;196;255muh oh! if you're seeing this, then that means that this part of the story hasn't been finished yet! \n" + 
                             "Would you like to...\x1b[0m", 
                         choices: [
                             {name: "try again?", value: "WXStsukasaRoom_1a"},
-                            {name: "choose a new path?", value: "chooseGroup"},
+                            {name: "try a new path?", value: "chooseGroup"},
                             {name: "Exit game", value: "itisfinished"}
                         ]
                     }
@@ -1499,7 +1504,7 @@ const args = yargs(hideBin(process.argv))
                 const group = await select({
                     message: "Who would you like to play as? \n" + 
                         "~WARNING~WARNING~WARNING~WARNING~WARNING~ \n" + 
-                        "(Only the FIRST TWO selections work as intended and the others will be fixed in the next update, so do NOT continue any further!!!!!!!! \n~WARNING~WARNING~WARNING~WARNING~WARNING~ \n\n or do, I can't really stop you, can I? \n         • ᴗ < ",
+                        "(Only the FIRST FOUR selections work as intended and the others will be fixed in the next update, so do NOT continue any further!!!!!!!! \n~WARNING~WARNING~WARNING~WARNING~WARNING~ \n\n or do, I can't really stop you, can I? \n         • ᴗ < ",
                     choices: [
                         { name: "Ichika Hoshino", value: "leonii" },
                         { name: "Minori Hanasato", value: "momojan" },
@@ -1729,7 +1734,7 @@ const args = yargs(hideBin(process.argv))
 //  mmj - 6ccb20->108,203,32: mino - ffcdac->225,205,172; haru - 99cdff->153,205,255; airi - ffa9cc->255,169,204; shizu - 9aeede->154,238,222
 //  vbs - ee1166->238,17,102: koha - ff679a->255,103,154; an - 00bbdc->0,187,220; ginger - ff7721->255,119,33; toya - 0077dd->0,119,221
 //  wxs - ff9900->255,153,0: tsuk - ffbb00->255,187,0; emu - ff66bc->255,102,188; nene - 34dd9a->52,221,154; rui - bb88ed->187,136,237
-//  n25 - 884499->136,68,15gcbvnvbmbmbbmhmghgffjtfdthz3: kana - bb6588->187,101,136; mafu - 8889cc->136,137,204; ena - ccaa87->204,170,135; mizu - e4a8ca->228,168,202
+//  n25 - 884499->136,68,153: kana - bb6588->187,101,136; mafu - 8889cc->136,137,204; ena - ccaa87->204,170,135; mizu - e4a8ca->228,168,202
 //  vs - 00cdba->0,205,186: miku - 33ccba->51,204,186; rin - ffcc11->255,204,17; len - ffee12->255,238,18; luka - ffbacc->255,186,204; meiko - de4444->222,68,68; kaito - 3367cd->51,103,203
 //  narrator (a playful miku!) - e0c4ff->224,196,255
 
