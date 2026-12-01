@@ -1397,24 +1397,26 @@ const args = yargs(hideBin(process.argv))
                         ]
                     },
                     wonderlandsSekai_1d: {
-                        prompt: "\"Nostalgic? Why would I find this place nostalgic?\" You ask confusedly." + 
-                            "The two exchange a look, that you can't read." + 
-                            "\"Make sure to come again but with everyone else next time!\" Miku says exctiedly, changing the subject. \"I'm sure they have the same feelings as you do!\"" + 
-                            "\"Who is this everyone else that you're talking about? why am I just getting more questions than answers?\" You exclaim." + 
-                            "\"Don't worry! As long as you keep looking for your ture feelings, we'll meet again soon!\"" + //kaito
-                            "You notice sparkly, near-transparent red, blue and yellow triangles appearing around you as your surroundings get lighter. \"Bye for now, Tsukasa! Until we meet again☆\"" + 
-                            "As your surroundings get brighter, you try to ask one more question. \"Wait, we'll meet again.. what does that-\"",
+                        prompt: "\"\x1b[38;2;255;187;0mNostalgic? Why would I find this place nostalgic?\x1b[0m\" You ask confusedly. \n" + 
+                            "The two exchange a look that you can't read. \n" + 
+                            "\"\x1b[38;2;51;204;186mMake sure to come again but with everyone else next time!\x1b[0m\" Miku says excitedly, changing the subject. \"\x1b[38;2;51;204;186mI'm sure they have the same feelings as you do!\x1b[0m\" \n" + 
+                            "\"\x1b[38;2;255;187;0mWho is this everyone else that you're talking about? Why am I just getting more questions than answers?\x1b[0m\" You exclaim. \n" + 
+                            "\"\x1b[38;2;51;103;203mDon't worry! As long as you keep looking for your true feelings, we'll meet again soon!\x1b[0m\" \n" + //kaito
+                            "You notice sparkly, near-transparent red, blue and yellow triangles appearing around you as your surroundings get lighter. \"\x1b[38;2;51;204;186mBye for now, Tsukasa! Until we meet again☆\x1b[0m\"" + 
+                            "As your surroundings get brighter, you try to ask one more question. \"\x1b[38;2;255;187;0mWait, we'll meet again.. what does that-\x1b[0m\"",
                         choices: [
                             {name: "-> next", value: "WXStsukasaRoom_2"}
                         ]
                     },
                     WXStsukasaRoom_2: {
-                        prompt: "/Huh?/ you open your eyes to see your room. \"I fell asleep?\"" + 
-                            "\"That was a strange dream... Something about a super hyper Hatusne Miku and also-\"" + 
-                            "\"Tsukasa?\" Saki opens your door, cutting off your thoughts. \"Tsukasa! if you don't leave right now you'll be late to your interview!\"" + 
-                            "\"I know that! And it's not an interview! It's an audition!\"" + 
-                            "\"It doesn't matter what its called. Just hurry up and go before you're late!\"",
-                        choices: []
+                        prompt: "/Huh?\x1b[0m] you open your eyes to see your room. \"I fell asleep?\x1b[0m\"" + 
+                            "\"That was a strange dream... Something about a super hyper Hatusne Miku and also-\x1b[0m\"" + 
+                            "\"Tsukasa?\x1b[0m\" Saki opens your door, cutting off your thoughts. \"\x1b[38;2Tsukasa! if you don't leave right now you'll be late to your interview!\x1b[0m\"" + 
+                            "\"I know that! And it's not an interview! It's an audition!\x1b[0m\"" + 
+                            "\"\x1b[38;2;255;221;69mIt doesn't matter what its called. Just hurry up and go before you're late!\x1b[0m\"",
+                        choices: [
+                            {name: "-> next", value: "WXSphoenixWonder_1"}
+                        ]
                     },
                     WXSphoenixWonder_1: {
                         prompt: "As you get to the Pheonix Wonderland amusement park, you check your watch, sighing in relief as you realize that you're not late." + 
