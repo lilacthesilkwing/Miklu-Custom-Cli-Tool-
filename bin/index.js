@@ -1346,7 +1346,7 @@ const args = yargs(hideBin(process.argv))
                             "\"\x1b[38;2;255;187;0mUntitled? I've never seen this song before...\x1b[0m\" You tap the blank icon of the song, and suddenly, bright light flashes from the phone, and you cover your eyes to shield them from the blinding light. \n" + 
                             "\"\x1b[38;2;255;187;0mArgh! It's so bright!\x1b[0m\"", 
                         choices: [
-                            {name: "-> next", value: "WXSplaceholder"},
+                            {name: "-> next", value: "wonderlandsSekai_1a"},
                         ]
                     },
                     wonderlandsSekai_1a: {
@@ -1371,11 +1371,11 @@ const args = yargs(hideBin(process.argv))
                             "\"\x1b[38;2;255;187;0mWhat? SEKAI?\x1b[0m\" \n" + 
                             "\"\x1b[38;2;51;103;203mThe SEKAI is a world created from your feelings.\x1b[0m\" KAITO elaborates. \n" + //kaito
                             "\"\x1b[38;2;255;187;0mWorld created from feelings? What's that supposed to even mean? How absurd!\x1b[0m\" You exclaim. \n" + 
-                            "\"\x1b[38;2;255;187;0m..Even if that was true, why are the two of you here?\x1b[0m\"" + 
-                            "\"\x1b[38;2;51;103;203mMiku and I are here because we want to help you find your true feelings.\x1b[0m\" KAITO smiled. \"\x1b[38;2;51;103;203mWhen you find your true feelings, songs will be born from them.\x1b[0m\"" + 
-                            "\"\x1b[38;2;255;187;0mYes, yes... It makes \x1b[3mperfect\x1b[23m sense that feelings will naturally transform into songs when..\x1b[0m\" You think out loud \"\x1b[38;2;255;187;0mThat doesn't make \x1b[3many\x1b[23m sense!\x1b[0m\"" + 
-                            "Ignoring the exclaimed \"\x1b[38;2;51;204;186mNoo!\x1b[0m\" from Miku, you continue, \"\x1b[38;2;255;187;0mBesides, my true feelings have always been to become the world's greatest star!\x1b[0m\"" + 
-                            "\"\x1b[38;2;51;204;186mWell,.. that's definitely a part of it, but...\x1b[0m\" Miku trails off." + 
+                            "\"\x1b[38;2;255;187;0m..Even if that was true, why are the two of you here?\x1b[0m\" \n" + 
+                            "\"\x1b[38;2;51;103;203mMiku and I are here because we want to help you find your true feelings.\x1b[0m\" KAITO smiled. \"\x1b[38;2;51;103;203mWhen you find your true feelings, songs will be born from them.\x1b[0m\" \n" + 
+                            "\"\x1b[38;2;255;187;0mYes, yes... It makes \x1b[3mperfect\x1b[23m sense that feelings will naturally transform into songs when..\x1b[0m\" You think out loud. \"\x1b[38;2;255;187;0mThat doesn't make \x1b[3many\x1b[23m sense!\x1b[0m\" \n" + 
+                            "Ignoring the exclaimed \"\x1b[38;2;51;204;186mNoo!\x1b[0m\" from Miku, you continue, \"\x1b[38;2;255;187;0mBesides, my true feelings have always been to become the world's greatest star!\x1b[0m\" \n" + 
+                            "\"\x1b[38;2;51;204;186mWell,.. that's definitely a part of it, but...\x1b[0m\" Miku trails off. \n" + 
                             "\"\x1b[38;2;51;103;203m..Do you even remember why you wanted to become a star in the first place, Tsukasa?\x1b[0m\"", //kaito says this part
                         choices: [
                             {name: "-> next", value: "wonderlandsSekai_1c"}
@@ -1383,15 +1383,15 @@ const args = yargs(hideBin(process.argv))
                     },
                     wonderlandsSekai_1c: {
                         //tsukas kun can't rrmemmber (might also be last sekai scene but i might split it) (Edit: its getting split)
-                        prompt: "\"What made me want to.. Well...\" You put your hand on your chin, thinking. \"Well, when I become a star.. I'll put on the bigeest shows ever!\"" + 
-                            "\"Uh huuh! ANd then.?\" Miku queiried, eyes sparkling." + 
-                            "\"Then when people come and see my show...\" You pause to build the anticipation, as miku askes \"Uhhuh? what about them?\"" + 
-                            "\"All eyes will be on the brightest star there: me!\" You exclaim proudly. \"Once they see me they will definitely cry tears of joy!\"" + 
-                            "\"Yeea-oh...\" Miku deflates instanly at your statement. \"I knew it.. you've completely forgotten...\"" + 
-                            "\"Poor tuskasa...\" KAITO shakes his head." + 
-                            "\"Wh-What is it?\" YOu look between the two frantically. \"What have I done to deserve such pitiful looks?\"" + 
-                            "\"Sorry about that,\" KAITO apologizes. \"But I really do hope you find your true feelings soon... And, also,.. if this SEKAI ever feels somewhat nostalgic...\"" + 
-                            "\"..please, hold on to those feelings.\"",
+                        prompt: "\"\x1b[38;2;255;187;0mWhat made me want to.. Well...\x1b[0m\" You put your hand on your chin, thinking. \"\x1b[38;2;255;187;0mWell, when I become a star.. I'll put on the biggest shows ever!\x1b[0m\" \n" + 
+                            "\"\x1b[38;2;51;204;186mUh huuh! And then.?\x1b[0m\" Miku queried, eyes sparkling. \n" + 
+                            "\"\x1b[38;2;255;184;0mThen when people come and see my show...\x1b[0m\" You pause to build the anticipation, as Miku asks \"\x1b[38;2;51;204;186mUhhuh? what about them?\x1b[0m\" \n" + 
+                            "\"\x1b[38;2;255;184;0mAll eyes will be on the brightest star there: me!\x1b[0m\" You exclaim proudly. \"\x1b[38;2;255;187;0mOnce they see me they will definitely cry tears of joy!\x1b[0m\" \n" + 
+                            "\"\x1b[38;2;51;204;186mYeea-oh...\x1b[0m\" Miku deflates instanly at your statement. \"\x1b[38;2;51;204;186mI knew it.. you've completely forgotten...\x1b[0m\" \n" + 
+                            "\"\x1b[38;2;51;103;203mPoor Tsukasa...\x1b[0m\" KAITO shakes his head. \n" + 
+                            "\"\x1b[38;2;255;187;0mWh-What is it?\x1b[0m\" YOu look between the two frantically. \"\x1b[38;2;255;187;0mWhat have I done to deserve such pitiful looks?\x1b[0m\" \n" + 
+                            "\"\x1b[38;2;51;103;203mSorry about that,\x1b[0m\" KAITO apologizes. \"\x1b[38;2;51;103;203mBut I really do hope you find your true feelings soon... And, also,.. if this SEKAI ever feels somewhat nostalgic...\x1b[0m\" \n" + 
+                            "\"\x1b[38;2;51;103;203m..please, hold on to those feelings.\x1b[0m\"",
                         choices: [
                             {name: "-> next", value: "wonderlandsSekai_1d"}
                         ]
