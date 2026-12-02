@@ -1461,15 +1461,11 @@ const args = yargs(hideBin(process.argv))
                 niigo: {
                     N25kanadeRoom_1a: {
                         //kanade edits music w/ the rest of nightcord
-                        prompt: "You adjust one of the settings on your music synthesiszer. \"\"" + 
-                            "*Ding* \"Hmm a noitfication?\" YOu open inght corad the thisg the " + 
-                            "/messgaes from yuki/" + 
-                            "/I have to kepe creating music/" + 
-                            "/memory of music box/" + 
-                            "\"need to keep workign\"" + 
-                            "*Flash* /Hmm?/",
+                        prompt: "*♪♫♪♫♪* You wince, hitting pause on the music track /No, no! This isn't the right sound../" + 
+                            " \"The subdivision is fine...\" You adjust one of the settings on your music syntheziszer. \"Maybe if I change the chord substitution on this section...\"" + 
+                            "*Blip* \"Hmm? A DM from Yuki?\"", 
                         choices: [
-                            {name: "check your files", value: "N25kanadeRoom_1b"},
+                            {name: "open Nightcord", value: "N25kanadeRoom_1b"},
                             {name: "continue composing", value: "N25deadend_1"},
                             {name: "try a different path?", value: "chooseGroup"},
                             {name: "Exit game", value: "itisfinished"}
@@ -1477,10 +1473,12 @@ const args = yargs(hideBin(process.argv))
                     },
                     N25deadend_1: {
                         //add more detail about backstory (just like father? at the end?)
-                        prompt: "kanade keep workoing and working and wokring" + 
-                            ".....thump" + 
-                            "" + 
-                            "",
+                        prompt: "Ignoring the notification, you continue working on the melody you are trying to create. \n" + 
+                            "\"No, no, no... This doesn't sound right either!\" You work for a very \n\n\nvery \n\n\n\nvery \n\n\n\n\nvery \n\n\n\n\n\n/very/ long time. \n\n\n\n\n\n\n" + 
+                            "/How long has it been since you started working?/ \n\n\n\n\n\n\n\n" + 
+                            ".....*thump*\n\n" + 
+                            "Oh... oh dear, maybe you should have taken a break... \n" + 
+                            "Would you like to...",
                         //"kandade gets transprted to new place- oh my gosh is that Hatsune Miku fr
                         choices: [
                             {name: "try again?", value: "N25kanadeRoom_1a"},
@@ -1489,6 +1487,16 @@ const args = yargs(hideBin(process.argv))
                         ]
                     },
                     N25kanadeRoom_1b: {
+                        prompt: "You open up Nightcord, positioning the window so that you can continue working while checking the message."
+                    },
+                    N25kanadeRoom_1c: {
+                        prompt: ""
+                            //c"/I have to kepe creating music/" + 
+                            //c"/memory of music box/" + 
+                            //c"\"need to keep workign\"" + 
+                            //c"*Flash* /Hmm?/","
+                    }
+                    N25kanadeRoom_1d: {
                         //kanade clicks through her music files and is transported to sekai when she tries to listen to untitled
                         prompt: "xidj",
                         choices: [
