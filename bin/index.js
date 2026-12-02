@@ -1476,23 +1476,27 @@ const args = yargs(hideBin(process.argv))
                         ]
                     },
                     N25deadend_1: {
-                        prompt: "kaade keep workoing and working and wokring" + 
+                        //add more detail about backstory (just like father? at the end?)
+                        prompt: "kanade keep workoing and working and wokring" + 
                             ".....thump" + 
+                            "" + 
                             "",
-                        //"kandade gets transprted to new place- oh my gosh is that Hatsune Miku from the hit game Project Sekai Colorful Stage featuring Hatsune Miku!!!!!??!?!????!??!?!??!?!?!?!?!?!?!?? omg wow so cool!!!!!",
+                        //"kandade gets transprted to new place- oh my gosh is that Hatsune Miku fr
                         choices: [
-                            {name: "so", value: "kande"},
-                            {name: "emoved", value: "enams"}
+                            {name: "try again?", value: "N25kanadeRoom_1a"},
+                            {name: "try a new path?", value: "enams"},
+                            {name: "Exit game", value: "itisfinished"}
                         ]
                     },
-                    enams: {
+                    N25kanadeRoom_1b: {
+                        //kanade clicks through her music files and is transported to sekai when she tries to listen to untitled
                         prompt: "xidj",
                         choices: [
                             {name: "dinc", value: "kande"},
                             {name: "omcos", value: "mafu"}
                         ]
-                    }
-                    //{name: "sec1", value: "opening", prompt: "Kanade compose"}
+                    },
+                    emptySekai_1a: {}
                 }
             };
 
@@ -1734,7 +1738,8 @@ const args = yargs(hideBin(process.argv))
 //  mmj - 6ccb20->108,203,32: mino - ffcdac->225,205,172; haru - 99cdff->153,205,255; airi - ffa9cc->255,169,204; shizu - 9aeede->154,238,222
 //  vbs - ee1166->238,17,102: koha - ff679a->255,103,154; an - 00bbdc->0,187,220; ginger - ff7721->255,119,33; toya - 0077dd->0,119,221
 //  wxs - ff9900->255,153,0: tsuk - ffbb00->255,187,0; emu - ff66bc->255,102,188; nene - 34dd9a->52,221,154; rui - bb88ed->187,136,237
-//  n25 - 884499->136,68,153: kana - bb6588->187,101,136; mafu - 8889cc->136,137,204; ena - ccaa87->204,170,135; mizu - e4a8ca->228,168,202
+//  n25 - 884499->136,68,15
+// 3: kana - bb6588->187,101,136; mafu - 8889cc->136,137,204; ena - ccaa87->204,170,135; mizu - e4a8ca->228,168,202
 //  vs - 00cdba->0,205,186: miku - 33ccba->51,204,186; rin - ffcc11->255,204,17; len - ffee12->255,238,18; luka - ffbacc->255,186,204; meiko - de4444->222,68,68; kaito - 3367cd->51,103,203
 //  narrator (a playful miku!) - e0c4ff->224,196,255
 
