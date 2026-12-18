@@ -587,7 +587,6 @@ const args = yargs(hideBin(process.argv))
     )
 
     //Project Sekai Story Adventure!
-    //will be worked on more week 2!
     .command(
         "letsplay",
         "Play through one of the main stories as a Project Sekai group leader!",
@@ -604,7 +603,7 @@ const args = yargs(hideBin(process.argv))
                         choices: [
                             {name: "wave at her.", value: "LNclass1C_1a"},
                             {name: "continue to look out the window.", value: "LNclass1C_1b"},
-                            {name: "turn back to your notebook and continue taking notes.", value: "deadend1_a"},
+                            {name: "turn back to your notebook and continue taking notes.", value: "deadend_1a"},
                             {name: "try a different path?", value: "chooseGroup"},
                             {name: "Exit game", value: "itisfinished"}
                         ]
@@ -626,20 +625,20 @@ const args = yargs(hideBin(process.argv))
                             {name: "-> next", value: "LNscramCross_1"}
                         ]
                     },
-                    deadend1_a: {
+                    deadend_1a: {
                         prompt: "You turn back to your notes, missing the wistful look Honami sends to the window before leaving.",
                         choices: [
-                            {name: "-> next", value: "deadend1_ba"}
+                            {name: "-> next", value: "deadend_1ba"}
                         ]
                     },
-                    deadend1_ba: { 
+                    deadend_1ba: { 
                         prompt: "At Scramble Crossing, you are too focused on getting home to notice Shiho looking at you from a short distance away, \n" + 
                             "and you cross the busy street without ever looking her way.",
                         choices: [
-                            {name: "-> next", value: "deadend1_c"}
+                            {name: "-> next", value: "deadend_1c"}
                         ]
                     },
-                    deadend1_c: {
+                    deadend_1c: {
                         prompt: "You make it home, and after dinner, you place your phone facedown on your desk as you begin your homework, \n" +
                             "ignoring the flashes of light coming from the screen. After you finish your homework, you go to sleep, ready to do this again the next day!\n\n" + 
                             "and again \n\n\nand again \n\n\n\n\x1b[3mand again \n\n\n\n\n\n\x1b[38;2;224;196;255mthis is boring. Do you wanna... \x1b[0m",
@@ -654,15 +653,15 @@ const args = yargs(hideBin(process.argv))
                             "While waiting for the light to change at Scramble Crossing, you notice Shiho near you at the crosswalk.\n" +
                             "\"\x1b[38;2;187;221;34mIchika?\x1b[0m\" Shiho questions. You decide to...",
                         choices: [
-                            {name: "turn away from her.", value: "deadend1_bb"},
+                            {name: "turn away from her.", value: "deadend_1bb"},
                             {name: "wave at her.", value: "LNscramCross_1a"},
                             {name: "dash over to her and start a conversation.", value: "LNscramCross_1b"}
                         ]    
                     },
-                    deadend1_bb: {
+                    deadend_1bb: {
                         prompt: "You cross quickly across the busy interesction, missing the chance to reply to Shiho.",
                         choices: [
-                            {name: "-> next", value: "deadend1_c"}
+                            {name: "-> next", value: "deadend_1c"}
                         ]
                     },
                     LNscramCross_1a: { 
@@ -1443,7 +1442,7 @@ const args = yargs(hideBin(process.argv))
                             "Would you like to...\x1b[0m",
                         choices: [
                             {name: "-> next", value: "WXSplaceholder"},
-                            {name: "choose a new path", value: "chooseGroup"},
+                            {name: "choose a new path?", value: "chooseGroup"},
                             {name: "Exit game", value: "itisfinished"}
                         ]
                     },
@@ -1462,10 +1461,10 @@ const args = yargs(hideBin(process.argv))
                     N25kanadeRoom_1a: {
                         //kanade edits music w/ the rest of nightcord
                         prompt: "*♪♫♪♫♪* You wince, hitting pause on the music track /No, no! This isn't the right sound../" + 
-                            " \"The subdivision is fine...\" You adjust one of the settings on your music syntheziszer. \"Maybe if I change the chord substitution on this section...\"" + 
-                            "*Blip* \"Hmm? A DM from Yuki?\"", 
+                            " \"The subdivision is fine...\" You adjust one of the settings on your audio workstation. \"Maybe if I change the chord substitution on this section...\"" + 
+                            "*Blip* \"Hmm? A DM from Yuki?\" You...", 
                         choices: [
-                            {name: "open Nightcord", value: "N25kanadeRoom_1b"},
+                            {name: "open Nightcord to check the notification", value: "N25kanadeRoom_1b"},
                             {name: "continue composing", value: "N25deadend_1"},
                             {name: "try a different path?", value: "chooseGroup"},
                             {name: "Exit game", value: "itisfinished"}
@@ -1477,25 +1476,53 @@ const args = yargs(hideBin(process.argv))
                             "\"No, no, no... This doesn't sound right either!\" You work for a very \n\n\nvery \n\n\n\nvery \n\n\n\n\nvery \n\n\n\n\n\n/very/ long time. \n\n\n\n\n\n\n" + 
                             "/How long has it been since you started working?/ \n\n\n\n\n\n\n\n" + 
                             ".....*thump*\n\n" + 
-                            "Oh... oh dear, maybe you should have taken a break... \n" + 
+                            "Oh... oh dear, maybe you /should/ have taken a break... \n" + 
                             "Would you like to...",
-                        //"kandade gets transprted to new place- oh my gosh is that Hatsune Miku fr
                         choices: [
                             {name: "try again?", value: "N25kanadeRoom_1a"},
-                            {name: "try a new path?", value: "enams"},
+                            {name: "try a different path?", value: "chooseGroup"},
                             {name: "Exit game", value: "itisfinished"}
                         ]
                     },
                     N25kanadeRoom_1b: {
-                        prompt: "You open up Nightcord, positioning the window so that you can continue working while checking the message."
+                        prompt: "You open up Nightcord, positioning the window so that you can continue working while checking the message. \n" + 
+                            "╭───────────────────────────────────────────────────────────────────────────────╮ \n" +
+                            "│                                   Nightcord                                    │ \n" +
+                            "|                                    /Yuki/                                      | \n" +
+                            "│────────────────────────────────────────────────────────────────────────────────│ \n" +
+                            "│ <I've sent you the lyrics for the new song.>                                   │ \n" +
+                            "│ <Can you look over them when you have time?>                                   │ \n" +
+                            "│                                                                      <thanks.> │ \n" +
+                            "│ <K, you haven't slept yet, right?>                                             │ \n" +
+                            "│ <You okay?>                                                                    │ \n" +
+                            "|                                                              <yeah, i'm fine.> | \n" + 
+                            "|                                         <you're up much later than usual too.> | \n" +
+                            "| <Hehe. Yeah, I guess.>                                                         | \n" +
+                            "| <You all just work so hard, so I wanted to do my part as well.>                | \n" +
+                            "| <We might not know each other irl, but since we're composing                   | \n" + 
+                            "| together, I want to do my best as well.>                                       | \n" +
+                            "|                                                                       <i see.> | \n" +
+                            "| <You're always up late working, though.>                                       | \n" +
+                            "| <Take care of yourself, ok?>                                                   | \n" +
+                            "|                                                                      <thanks.> | \n" +
+                            "│ ────────────────────────────────────────────────────────────────────────────── │ \n" +
+                            "│ /Type here/                                                                    │ \n" +
+                            "╰───────────────────────────────────────────────────────────────────────────────╯",
+                        choices: [
+                            {name: "-> next", value: "N25kanadeRoom_1c"}
+                        ]
                     },
                     N25kanadeRoom_1c: {
-                        prompt: ""
-                            //c"/I have to kepe creating music/" + 
+                        prompt: "You slide the message window behind your workstation. /I can't stop composing/" +
+                            "\"..not until I can\"", 
                             //c"/memory of music box/" + 
                             //c"\"need to keep workign\"" + 
                             //c"*Flash* /Hmm?/","
-                    }
+                        choices: [
+                            {name: "continue working on ur song", value: "N25deadend_1"},
+                            {name: "check the suspicious file?", value: "N25"}
+                        ]
+                    },
                     N25kanadeRoom_1d: {
                         //kanade clicks through her music files and is transported to sekai when she tries to listen to untitled
                         prompt: "xidj",
@@ -1729,6 +1756,7 @@ const args = yargs(hideBin(process.argv))
     .help()
     .parseAsync();
 
+//Lilac's notes
 
 //to do: test miklu desc legacy (+ all the other legacy commands)
 //       test all the new desc commands (just leonii for now) 
@@ -1736,6 +1764,9 @@ const args = yargs(hideBin(process.argv))
 
 //instructions for publishing
 //RUN: npm link (to test) -> npm version patch -> npm login -> npm publish ./Miklu-Custom-Cli-Tool- 2nd part not necessary sometimes tho i think
+
+//to extract vscode from codespaces
+//RUN: zip -r vscode-history.zip ~/.vscode-remote/data/User/History
 
 //color codes notes
 // \x1b[36m to start and \x1b[0m to end (same end for all methods) [to end just italics use \x1b[23m]
