@@ -1460,9 +1460,9 @@ const args = yargs(hideBin(process.argv))
                 niigo: {
                     N25kanadeRoom_1a: {
                         //kanade edits music w/ the rest of nightcord
-                        prompt: "*♪♫♪♫♪* You wince, hitting pause on the music track /No, no! This isn't the right sound../" + 
-                            " \"The subdivision is fine...\" You adjust one of the settings on your audio workstation. \"Maybe if I change the chord substitution on this section...\"" + 
-                            "*Blip* \"Hmm? A DM from Yuki?\" You...", 
+                        prompt: "*♪♫♪♫♪* You wince, hitting pause on the music track /No, no! This isn't the right sound../ \n" + 
+                            " \"The subdivision is fine...\" You adjust one of the settings on your audio workstation. \"Maybe if I change the chord substitution on this section...\" \n" + 
+                            "*Blip* \"Hmm? A DM from Yuki?\" You... \n", 
                         choices: [
                             {name: "open Nightcord to check the notification", value: "N25kanadeRoom_1b"},
                             {name: "continue composing", value: "N25deadend_1"},
@@ -1513,13 +1513,16 @@ const args = yargs(hideBin(process.argv))
                         ]
                     },
                     N25kanadeRoom_1c: {
-                        prompt: "You slide the message window behind your workstation. /I can't stop composing/" +
-                            "\"..not until I can\"", 
-                            //c"/memory of music box/" + 
-                            //c"\"need to keep workign\"" + 
-                            //c"*Flash* /Hmm?/","
+                        prompt: "You slide the message window behind your workstation. /I can't stop composing.../" +
+                            "\"..not until I can write a song that makes somebody happy...\"" + 
+                            "/\"Dad only becamae like that because my songs don't make other's happy.\"/ " +
+                            "/\"My songs hurt him.\" \n\"..it was my fault. I stole music from him.\"/" +
+                            "/\"so, I must become a composer whose songs can bring happiness to someone.\" \n \"Anyone.\"/ \n\n\n" +
+                            "/\"I must compose... I must compose..\"/ \n\n" +
+                            "A flash of light from the screen in front of you pulls you out of your thoughts, interrupting your focus. \"Hmm?\"" + 
+                            "Do you...",
                         choices: [
-                            {name: "continue working on ur song", value: "N25deadend_1"},
+                            {name: "continue working ", value: "N25deadend_1"},
                             {name: "check the suspicious file?", value: "N25"}
                         ]
                     },
